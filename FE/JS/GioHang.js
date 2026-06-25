@@ -11,7 +11,7 @@ let shippingFee = 0;
 const discountCodes = {
     "GAMING50": { discount: 0.5, type: "percent" },
     "SAVE100K": { discount: 100000, type: "fixed" },
-    "FREESHIP": { discount: 50000, type: "fixed" },
+    "FREESHIP": { discount: 30000, type: "fixed" },
     "WELCOME": { discount: 0.1, type: "percent" }
 };
 

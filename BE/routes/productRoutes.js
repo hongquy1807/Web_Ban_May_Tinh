@@ -26,8 +26,8 @@ const upload = multer({
 });
 
 // --- 2. CÁC ROUTE API ---
-
-// [GET] Lấy danh sách sản phẩm
+ 
+// [GET] hiển thị sản phẩm
 router.get("/products", (req, res) => {
     const sql = "SELECT * FROM SANPHAM ORDER BY MaSanPham DESC";
     db.query(sql, (err, result) => {
